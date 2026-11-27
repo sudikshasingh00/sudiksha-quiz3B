@@ -158,7 +158,19 @@ button:hover {
    drift across the sky from -150px to 100vw (the full width of the
    window) at a steady speed, with no speeding up or slowing down, and
    keep going forever. One trip takes 20 seconds. */
-
+@keyframes float {
+    from {
+    transform: translateX(0);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  to {
+    transform: translateX(50vw);
+    opacity: 0;
+  }
+}
 
 
 /* TASK 4: Write a keyframe animation called spin. The sun should turn
