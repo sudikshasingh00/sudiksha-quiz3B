@@ -191,10 +191,14 @@ button:hover {
     rotate: -360deg;
   }
 }
-
-.sun:hover {
+.sun {
   animation-name: spin;
-  animation-duration: 10sec;
-  animation-delay: 0.2s;
+  animation-duration: 10sec infinite;
+  animation-delay: 0ms;
   animation: spin 10s infinite;
+  animation-fill-mode: forwards;
+  animation-play-state: paused;
+}
+.sun:hover {
+  animation-play-state: running;
 }
