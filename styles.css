@@ -160,18 +160,24 @@ button:hover {
    keep going forever. One trip takes 20 seconds. */
 @keyframes float {
     from {
-    transform: translateX(0);
-    opacity: 0;
+    transform: translateX(-150px);
+    opacity: 100;
   }
   50% {
     opacity: 1;
   }
   to {
-    transform: translateX(50vw);
-    opacity: 0;
+    transform: translateX(100vw);
+    opacity: 100;
   }
 }
 
+.cloud-1 {
+  animation: float 20s infinite;
+}
+.cloud-2 {
+  animation: float 20s infinite;
+}
 
 /* TASK 4: Write a keyframe animation called spin. The sun should turn
    one full circle every 10 seconds at a steady speed, forever, but
