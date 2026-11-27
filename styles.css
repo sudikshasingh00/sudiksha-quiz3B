@@ -138,7 +138,10 @@ footer {
 
 /* TASK 1: Tilt the "Open Saturdays" badge 10 degrees anticlockwise and
    make it 1.2 times its normal size. Use a transform. */
-
+.badge {
+  transform: rotateZ(-10deg);
+  size: 1.2px;
+}
 
 
 /* TASK 2: When the mouse is over the "Book a trek" button, it should
